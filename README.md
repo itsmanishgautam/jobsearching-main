@@ -31,9 +31,9 @@ A web-based Job Searching Portal built using Django. This platform allows admins
 ## 🚀 How to Run Locally
 
 ```bash
-# Clone the repository (replace with your repo URL)
-git clone https://github.com/your-username/jobsearch-portal.git
-cd jobsearch-portal
+# Clone the repository
+git clone https://github.com/itsmanishgautam/jobsearching-main.git
+cd jobsearching-main
 
 # Set up virtual environment
 python -m venv myenv
